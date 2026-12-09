@@ -19,6 +19,7 @@ The Barangay Q is an appointment management application built on Python programm
 ## Team
 - Nhich Kale D. Canete
 - Nelo A. Castillo
+- Debmark Lee U. Clacio
 - Kiel Jerbi G. Galicia
 - Renz Andrei Medrick G. Lim
 
